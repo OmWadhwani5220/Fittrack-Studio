@@ -1,0 +1,51 @@
+home.aspx backup
+
+<h2
+      style="box-sizing: border-box; background: 0px 0px rgb(244, 244, 244); border: 0px; font-size: 28px; margin: 0px 0px 22px; outline: 0px; padding: 0px; vertical-align: baseline; font-family: Roboto, sans-serif; color: rgb(26, 28, 25); font-weight: 500; line-height: 30px; text-transform: uppercase; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      WHY APPLE FITNESS CLUB?</h2>
+
+
+    <p><b> Have you always wanted to join a gym but feel like its too expensive or if you don’t think getting into a
+        good physical condition involves having the right attitude, then think again?</b></p>
+
+    <p><b>Once you discover what your true motive for your gym membership is, you will be able to push aside the various
+        hostilities and start to enjoy your membership at our apple fitness.</b></p>
+
+    <p><b>There are quite a few benefits for signing up for your membership at one of the best fitness centre at
+        Ulhasnagar-APPLE FITNESS CLUB. With the three star luxurious ambience, not only will you be able to easily work
+        any part of the body that you will improve , but also you’ll have access to the best personal trainers, world
+        class standard and up-to date latest equipments, health foods and variety of group exercise classes .
+        Once you discover what your true motive for your gym membership is, you will be able to push aside the various
+        hostilities and start to enjoy your membership at our apple fitness.</b></p>
+
+    <p><b>Whether you feel like you need to get in shape or just want to maintain your current physique, a membership at
+        apple fitness is the best way to do that.</b></p>
+    <br />
+    <marquee>
+      <h1 style="margin-left:18vh">Welcome To AFC</h1>
+    </marquee>
+
+    <%-- --%>
+      <br />
+      <br />
+      <br />
+      <b>
+        <h2> BODY MASS INDEX (BMI) Calculator</h2>
+      </b>
+
+
+      <label for="height">Please Enter your Height in Inches :</label>
+      <asp:TextBox ID="height" class="form-control" placeholder="0" runat="server" />
+
+      <br />
+      <label for="weight">Please Enter your weight in Pounds :</label>
+      <asp:TextBox ID="weight" class="form-control" placeholder="0" runat="server" /><br />
+      <asp:Button ID="Button1" runat="server" class="btn btn-success" OnClick="Button1_Click" Text="Calculate BMI" />
+
+
+      <div class=bmiStyle role="alert" id="bmi" runat="server">
+        <h4>
+          <asp:Label ID="result" Text="Body Mass Index" runat="server" />
+        </h4>
+      </div>

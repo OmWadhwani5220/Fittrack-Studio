@@ -1,0 +1,236 @@
+.main11 {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.part1, .part2 {
+    width: 48%;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.part2 {
+    overflow-x: auto;
+}
+
+/* Title Styling */
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+.style1 {
+    font-weight: bold;
+    color: #222;
+    width: 35%;
+}
+
+.style4 {
+    width: 65%;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+textarea {
+    resize: vertical;
+}
+
+asp\:Image {
+    display: block;
+    margin-top: 10px;
+}
+
+/* Buttons */
+td[colspan="3"] {
+    text-align: center;
+    padding-top: 15px;
+}
+
+/* GridView */
+.part2 table {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main11 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .part1, .part2 {
+        width: 100%;
+        padding: 15px;
+    }
+}
+.trainer-grid {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.trainer-grid th {
+    background: #2c3e50;
+    color: white;
+    padding: 15px 12px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #34495e;
+}
+
+.trainer-grid td {
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #333;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.trainer-grid tr:last-child td {
+    border-bottom: none;
+}
+
+.trainer-grid tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.trainer-grid tr:hover td {
+    background-color: #e8f4ff;
+    transform: translateX(6px);
+}
+
+/* Column specific styles */
+.trainer-grid .id-column {
+    width: 5%;
+    text-align: center;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.trainer-grid .name-column {
+    width: 15%;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.trainer-grid .email-column {
+    width: 20%;
+    color: #3498db;
+}
+
+.trainer-grid .gender-column {
+    width: 10%;
+    text-align: center;
+}
+
+.trainer-grid .address-column {
+    width: 25%;
+    line-height: 1.4;
+}
+
+.trainer-grid .mobile-column {
+    width: 12.5%;
+    font-family: 'Consolas', monospace;
+    color: #27ae60;
+}
+
+.trainer-grid .ptcost-column {
+    width: 12.5%;
+    text-align: right;
+    font-weight: 500;
+    color: #e74c3c;
+}
+
+/* Optional: Add responsive styles */
+@media (max-width: 768px) {
+    .trainer-grid {
+        font-size: 13px;
+        border-radius: 6px;
+    }
+
+    .trainer-grid th,
+    .trainer-grid td {
+        padding: 10px 8px;
+    }
+
+    .trainer-grid tr:hover td {
+        transform: translateX(0);
+    }
+}
+
+/* Optional: Add a wrapper for horizontal scrolling on small screens */
+.grid-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+/* Optional: Add header group styling */
+.trainer-grid .header-row {
+    background: linear-gradient(45deg, #2c3e50, #3498db);
+}
+
+/* Optional: Add custom scrollbar */
+.grid-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.grid-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.grid-wrapper::-webkit-scrollbar-thumb {
+    background: #2c3e50;
+    border-radius: 4px;
+}
+
+.grid-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #34495e;
+}
